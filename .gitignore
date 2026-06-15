@@ -35,3 +35,7 @@ dist-ssr
 test-emailjs.json
 test-emailjs.ps1
 
+# Environment variables — never commit these
+.env
+.env.local
+.env.*.local
