@@ -12,4 +12,6 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Override the default Cloudflare preset so the build targets Vercel's serverless runtime.
+  nitro: { preset: "vercel" },
 });
