@@ -104,7 +104,7 @@ function Catalog() {
         <Reveal>
           <p className="eyebrow">The Collections</p>
           <h1 className="mt-4 font-display text-5xl text-primary md:text-7xl text-balance">Six chapters of couture.</h1>
-          <p className="mt-6 max-w-2xl text-muted-foreground">From everyday kurtis to once-in-a-lifetime bridal — each piece is hand-finished in our Mumbai atelier.</p>
+          <p className="mt-6 max-w-2xl text-muted-foreground">From everyday kurtis to once-in-a-lifetime bridal — each piece is hand-finished in our Chennai atelier.</p>
         </Reveal>
 
         <div className="mt-12 flex flex-wrap gap-2">

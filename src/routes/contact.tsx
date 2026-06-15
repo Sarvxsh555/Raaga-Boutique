@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import { Mail, MapPin, Phone, Instagram, Facebook, Youtube, Send } from "lucide-react";
+import { Mail, MapPin, Phone, Send } from "lucide-react";
 import { useState } from "react";
 import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
 import {
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Raaga Boutique" },
-      { name: "description", content: "Visit Raaga Boutique in Bandra West, Mumbai or write to us about commissions and consultations." },
+      { name: "description", content: "Visit Raaga Boutique in West Mogappair, Chennai or write to us about commissions and consultations." },
       { property: "og:title", content: "Contact — Raaga Boutique" },
       { property: "og:description", content: "Visit, call, or write to Raaga Boutique." },
     ],
@@ -23,9 +23,9 @@ export const Route = createFileRoute("/contact")({
 });
 
 const CONTACTS = [
-  { icon: MapPin, label: "Atelier", v: "14 Linking Road, Bandra West, Mumbai 400050" },
-  { icon: Phone, label: "Telephone", v: "+91 98200 14000" },
-  { icon: Mail, label: "Correspondence", v: "care@raagaboutique.com" },
+  { icon: MapPin, label: "Atelier", v: "25/12 Sundaresan Street, West Mogappair, Chennai" },
+  { icon: Phone, label: "Telephone", v: "+91 8675807792" },
+  { icon: Mail, label: "Correspondence", v: "emiliysaran4@gmail.com" },
 ];
 
 function Contact() {
@@ -184,19 +184,11 @@ function Contact() {
         <div className="relative overflow-hidden rounded-lg border border-border bg-primary/5">
           <iframe
             title="Raaga Boutique location"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=72.825%2C19.052%2C72.845%2C19.072&layer=mapnik"
-            className="h-full min-h-[420px] w-full"
+            src="https://maps.google.com/maps?q=13.0796,80.1757(Raga%20Boutique%20-%2025%2F12%20Sundaresan%20Street%20West%20Mogappair%20Chennai)&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            className="h-full min-h-[420px] w-full border-0"
+            allowFullScreen
             loading="lazy"
           />
-          <div className="absolute bottom-6 left-6 right-6 rounded-md glass p-5">
-            <p className="font-display text-xl text-primary">Visit the atelier</p>
-            <p className="mt-1 text-sm text-muted-foreground">Mon–Sat · 11am to 8pm · By appointment</p>
-            <div className="mt-4 flex gap-2">
-              {[Instagram, Facebook, Youtube].map((Icon, i) => (
-                <a key={i} href="#" className="grid h-9 w-9 place-items-center rounded-full bg-primary text-primary-foreground transition hover:bg-primary-dark"><Icon size={14} /></a>
-              ))}
-            </div>
-          </div>
         </div>
       </section>
 

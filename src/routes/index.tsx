@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Raaga Boutique — Luxury Indian Couture" },
-      { name: "description", content: "Premium sarees, lehengas and bridal couture, hand-crafted in our Mumbai atelier." },
+      { name: "description", content: "Premium sarees, lehengas and bridal couture, hand-crafted in our Chennai atelier." },
       { property: "og:title", content: "Raaga Boutique" },
       { property: "og:description", content: "Premium sarees, lehengas and bridal couture." },
     ],
@@ -50,7 +50,7 @@ function Home() {
               Heritage,<br/><em className="not-italic text-foreground">re-imagined</em>.
             </motion.h1>
             <motion.p variants={fade} className="mt-8 max-w-xl text-base text-foreground/80 md:text-lg">
-              Sarees, lehengas and bespoke couture, hand-finished in our Mumbai atelier for the women who wear their stories.
+              Sarees, lehengas and bespoke couture, hand-finished in our Chennai atelier for the women who wear their stories.
             </motion.p>
             <motion.div variants={fade} className="mt-10 flex flex-wrap items-center gap-4">
               <Link to="/catalog"><MagneticButton variant="primary">Shop Collection <ArrowRight size={14} /></MagneticButton></Link>

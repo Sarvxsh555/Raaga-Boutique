@@ -373,10 +373,10 @@ const PHOTO_PRODUCTS: Product[] = Object.entries(photoImages)
 export const PRODUCTS: Product[] = [...PHOTO_PRODUCTS, ...CURATED_PRODUCTS];
 
 export const TESTIMONIALS = [
-  { name: "Aanya Mehta", city: "Mumbai", rating: 5, text: "Raaga made my bridal lehenga feel like a private symphony. The fittings, the fabrics — every detail considered." },
-  { name: "Ishita Rao", city: "Bengaluru", rating: 5, text: "Heirloom craftsmanship without the heaviness. I wore my saree at a state dinner and it photographed beautifully." },
-  { name: "Priya Suresh", city: "Chennai", rating: 5, text: "From sketch to final stitch, the atelier listened to every word. The result was emotional." },
-  { name: "Sara Khan", city: "Delhi", rating: 5, text: "The kurtis fit like they were grown around me. I keep returning for the quiet luxury." },
-  { name: "Meher Joshi", city: "Pune", rating: 5, text: "A house that respects tradition and tailors for now. Raaga is my forever address." },
-  { name: "Naina Iyer", city: "Hyderabad", rating: 5, text: "I trusted Raaga with my mother's saree restoration. It came back as poetry." },
+  { name: "Kavitha Rajan", city: "Chennai", rating: 5, text: "The silk saree I ordered was stunning. Everyone at the wedding complimented it!" },
+  { name: "Deepa Krishnan", city: "Coimbatore", rating: 5, text: "They made my bridal lehenga exactly as I wanted. Felt like a queen!" },
+  { name: "Suganya Murugan", city: "Chennai", rating: 5, text: "Buying kurtis here for 2 years. Quality and fit are always perfect." },
+  { name: "Revathi Subramanian", city: "Salem", rating: 5, text: "Beautiful Kanjivaram saree for my sister's engagement. The zari work was stunning!" },
+  { name: "Anitha Selvam", city: "Madurai", rating: 5, text: "My daughter looked adorable in their kids' pavadai. Lovely stitching and soft fabric!" },
+  { name: "Preethi Balaji", city: "Chennai", rating: 5, text: "Best boutique in Chennai. Friendly staff and amazing finish on my churidar!" },
 ];

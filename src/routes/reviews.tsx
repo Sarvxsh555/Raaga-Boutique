@@ -133,7 +133,7 @@ function Reviews() {
                     <Label htmlFor="city" className="text-xs tracking-[0.1em] uppercase text-muted-foreground">City</Label>
                     <Input
                       id="city"
-                      placeholder="e.g. Mumbai"
+                      placeholder="e.g. Chennai"
                       value={city}
                       onChange={(e) => setCity(e.target.value)}
                       className="border-border bg-card focus-visible:ring-primary focus-visible:border-primary text-sm"

@@ -185,7 +185,7 @@ function Footer() {
         <div className="md:col-span-2">
           <p className="font-display text-3xl">Raaga</p>
           <p className="mt-4 max-w-sm text-sm text-primary-foreground/70">
-            A house of couture for the modern woman. Hand-finished sarees, lehengas and bespoke creations crafted in our Mumbai atelier.
+            A house of couture for the modern woman. Hand-finished sarees, lehengas and bespoke creations crafted in our Chennai atelier.
           </p>
           <div className="mt-6 flex gap-3">
             {[Instagram, Facebook, Youtube].map((Icon, i) => (
@@ -206,10 +206,10 @@ function Footer() {
         <div>
           <p className="text-[0.7rem] tracking-[0.3em] uppercase opacity-70">Atelier</p>
           <ul className="mt-5 space-y-3 text-sm opacity-80">
-            <li>14 Linking Road</li>
-            <li>Bandra West, Mumbai 400050</li>
-            <li>+91 98200 14000</li>
-            <li>care@raagaboutique.com</li>
+            <li>25/12 Sundaresan Street</li>
+            <li>West Mogappair, Chennai</li>
+            <li>+91 8675807792</li>
+            <li>emiliysaran4@gmail.com</li>
           </ul>
         </div>
       </div>
