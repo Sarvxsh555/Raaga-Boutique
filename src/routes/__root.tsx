@@ -216,7 +216,17 @@ function Footer() {
       <div className="border-t border-primary-foreground/15">
         <div className="container-luxe flex flex-col items-center justify-between gap-3 py-6 text-xs opacity-70 md:flex-row">
           <p>© {new Date().getFullYear()} Raaga Boutique. All rights reserved.</p>
-          <p>Crafted with intention in India.</p>
+          <div className="flex items-center gap-2" aria-label="Powered by OneSash">
+            <span>Powered by</span>
+            <img
+              src="/onesash-wolf-emblem.png"
+              alt="OneSash wolf and crescent emblem"
+              width={42}
+              height={42}
+              className="onesash-mark h-9 w-9 object-contain"
+            />
+            <span className="font-medium tracking-[0.08em] text-primary-foreground/90">OneSash</span>
+          </div>
         </div>
       </div>
     </footer>
