@@ -29,6 +29,7 @@
   --color-ivory: var(--ivory);
   --color-ink: var(--ink);
   --color-gold: var(--gold);
+  --color-champagne: var(--champagne);
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
   --color-border: var(--border);
@@ -45,6 +46,7 @@
   --ivory: oklch(0.985 0.012 60);          /* warm off-white */
   --ink: oklch(0.47 0.13 350);             /* #993A8B magenta — primary */
   --gold: oklch(0.74 0.16 50);             /* #E68057 sunset orange — accent */
+  --champagne: color-mix(in oklab, var(--ivory) 78%, var(--gold)); /* #FFE1CE warm champagne */
 
   --background: var(--ivory);
   --foreground: oklch(0.28 0.06 350);      /* deep mulberry text */
@@ -99,12 +101,6 @@
     font-weight: 500;
     letter-spacing: -0.01em;
   }
-}
-
-/* Converts the supplied black-on-white emblem into a soft ivory footer mark. */
-.onesash-mark {
-  filter: invert(1) sepia(0.12) saturate(0.65) brightness(1.8);
-  mix-blend-mode: screen;
 }
 
 @media (prefers-reduced-motion: reduce) {

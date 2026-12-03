@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -26,7 +27,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -214,18 +215,22 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-primary-foreground/15">
-        <div className="container-luxe flex flex-col items-center justify-between gap-3 py-6 text-xs opacity-70 md:flex-row">
-          <p>© {new Date().getFullYear()} Raaga Boutique. All rights reserved.</p>
-          <div className="flex items-center gap-2" aria-label="Powered by OneSash">
-            <span>Powered by</span>
-            <img
-              src="/onesash-wolf-emblem.png"
-              alt="OneSash wolf and crescent emblem"
-              width={42}
-              height={42}
-              className="onesash-mark h-9 w-9 object-contain"
-            />
-            <span className="font-medium tracking-[0.08em] text-primary-foreground/90">OneSash</span>
+        <div className="container-luxe flex flex-col items-center justify-between gap-4 py-5 text-xs md:flex-row">
+          <p className="text-primary-foreground/65">© {new Date().getFullYear()} Raaga Boutique. All rights reserved.</p>
+          <div className="flex items-center gap-2.5" aria-label="Powered by OneSash">
+            <span className="text-primary-foreground/60">Powered by</span>
+            <span className="inline-flex items-center gap-1.5">
+              <img
+                src="/onesash-wolf-emblem.png"
+                alt="OneSash wolf and crescent emblem"
+                width={28}
+                height={28}
+                className="h-7 w-7 shrink-0 object-contain"
+              />
+              <span className="font-display text-[1.05rem] leading-none tracking-[0.05em] text-champagne">
+                OneSash
+              </span>
+            </span>
           </div>
         </div>
       </div>

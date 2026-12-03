@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Star, Quote, Plus } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
-import { getReviews, addReview } from "@/lib/api/reviews.functions";
+import { getReviews, addReview, type Review } from "@/lib/api/reviews.functions";
 import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
 import {
   Dialog,
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/reviews")({
 });
 
 function Reviews() {
-  const reviews = Route.useLoaderData();
+  const reviews: Review[] = Route.useLoaderData();
   const router = useRouter();
   const [open, setOpen] = useState(false);
 
